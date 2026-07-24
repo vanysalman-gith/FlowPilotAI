@@ -1,4 +1,4 @@
-# FlowPilot AI# FlowPilot AI
+# FlowPilot AI
 
 ## Mission
 
